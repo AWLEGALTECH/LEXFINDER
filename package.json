@@ -5,7 +5,7 @@
   "description": "LEX FINDER — extrator inteligente de cobranças indevidas em extratos bancários.",
   "type": "module",
   "engines": {
-    "node": "20.x"
+    "node": "22.x"
   },
   "scripts": {
     "dev": "vite",
