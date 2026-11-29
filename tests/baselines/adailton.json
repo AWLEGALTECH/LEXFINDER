@@ -1,0 +1,55 @@
+{
+  "clientName": "ADAILTON DA SILVA PEREIRA",
+  "totalOcorrencias": 432,
+  "totalValor": 51441.92,
+  "categorias": {
+    "cesta": {
+      "count": 98,
+      "valor": 2711.71
+    },
+    "seguros": {
+      "count": 31,
+      "valor": 276.05
+    },
+    "encargos": {
+      "count": 55,
+      "valor": 3096.34
+    },
+    "credito": {
+      "count": 34,
+      "valor": 5385.18
+    },
+    "invest_facil": {
+      "count": 8,
+      "valor": 3770.52
+    },
+    "gastos_cartao": {
+      "count": 24,
+      "valor": 2132.1
+    },
+    "mora": {
+      "count": 108,
+      "valor": 16414.57
+    },
+    "tarifas": {
+      "count": 20,
+      "valor": 68.75
+    },
+    "anuidade": {
+      "count": 26,
+      "valor": 516.22
+    },
+    "adiantamento": {
+      "count": 16,
+      "valor": 704.4
+    },
+    "bx_ant_financ": {
+      "count": 11,
+      "valor": 8999.64
+    },
+    "op_vencidas": {
+      "count": 1,
+      "valor": 7366.44
+    }
+  }
+}

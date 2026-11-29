@@ -1,0 +1,16 @@
+{
+  "clientName": "DAVID PONCIANO DA SILVA",
+  "totalOcorrencias": 8,
+  "totalValor": 4476.9,
+  "categorias": {
+    "cesta": {
+      "count": 7,
+      "valor": 151.6
+    },
+    "op_vencidas": {
+      "count": 1,
+      "valor": 4325.3
+    }
+  },
+  "nota": "PDF unico 'Ultimos Lancamentos' Folha 2/2 — fallback ativado"
+}

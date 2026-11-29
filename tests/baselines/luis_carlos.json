@@ -1,0 +1,31 @@
+{
+  "clientName": "LUIS CARLOS MARQUES DE ALMEIDA",
+  "totalOcorrencias": 166,
+  "totalValor": 9374.97,
+  "categorias": {
+    "encargos": {
+      "count": 46,
+      "valor": 1987.86
+    },
+    "cesta": {
+      "count": 50,
+      "valor": 1913
+    },
+    "mora": {
+      "count": 18,
+      "valor": 2936.95
+    },
+    "tarifas": {
+      "count": 22,
+      "valor": 54.65
+    },
+    "credito": {
+      "count": 26,
+      "valor": 2365.11
+    },
+    "adiantamento": {
+      "count": 4,
+      "valor": 117.4
+    }
+  }
+}

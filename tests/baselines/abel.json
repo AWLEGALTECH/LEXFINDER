@@ -1,0 +1,35 @@
+{
+  "clientName": "ABEL MOTA NOGUEIRA",
+  "totalOcorrencias": 99,
+  "totalValor": 5816.16,
+  "categorias": {
+    "cesta": {
+      "count": 10,
+      "valor": 283.2
+    },
+    "tarifas": {
+      "count": 5,
+      "valor": 21.3
+    },
+    "tit_cap": {
+      "count": 25,
+      "valor": 1031.75
+    },
+    "credito": {
+      "count": 10,
+      "valor": 286.52
+    },
+    "mora": {
+      "count": 31,
+      "valor": 3868.35
+    },
+    "adiantamento": {
+      "count": 10,
+      "valor": 259.85
+    },
+    "encargos": {
+      "count": 8,
+      "valor": 65.19
+    }
+  }
+}

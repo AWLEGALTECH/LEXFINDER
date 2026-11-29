@@ -1,0 +1,39 @@
+{
+  "clientName": "ZEILDO ALMEIDA FREITAS",
+  "totalOcorrencias": 399,
+  "totalValor": 30940.03,
+  "categorias": {
+    "encargos": {
+      "count": 108,
+      "valor": 1439.4
+    },
+    "gastos_cartao": {
+      "count": 144,
+      "valor": 22810.02
+    },
+    "cesta": {
+      "count": 90,
+      "valor": 1944.5
+    },
+    "anuidade": {
+      "count": 5,
+      "valor": 53.53
+    },
+    "tarifas": {
+      "count": 7,
+      "valor": 45.45
+    },
+    "credito": {
+      "count": 10,
+      "valor": 10.22
+    },
+    "mora": {
+      "count": 28,
+      "valor": 4253.94
+    },
+    "mora_telefone": {
+      "count": 7,
+      "valor": 382.97
+    }
+  }
+}

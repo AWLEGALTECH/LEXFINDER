@@ -1,0 +1,43 @@
+{
+  "clientName": "CLAUDIA NAYARA LIRA LEMOS",
+  "totalOcorrencias": 133,
+  "totalValor": 18448.24,
+  "categorias": {
+    "reg_lancamento": {
+      "count": 1,
+      "valor": 498.58
+    },
+    "seguros": {
+      "count": 42,
+      "valor": 259.48
+    },
+    "encargos": {
+      "count": 32,
+      "valor": 2889.35
+    },
+    "cesta": {
+      "count": 2,
+      "valor": 41.9
+    },
+    "invest_facil": {
+      "count": 16,
+      "valor": 11713.62
+    },
+    "tarifas": {
+      "count": 1,
+      "valor": 3.35
+    },
+    "credito": {
+      "count": 16,
+      "valor": 508.33
+    },
+    "credito_terceiros": {
+      "count": 3,
+      "valor": 595.22
+    },
+    "mora": {
+      "count": 20,
+      "valor": 1938.41
+    }
+  }
+}
